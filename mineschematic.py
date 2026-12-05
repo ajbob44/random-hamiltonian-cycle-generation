@@ -2,7 +2,7 @@ import mcschematic
 import json
 
 blocks = ["air","white_wool", "black_wool","black_wool","red_wool","stone","gray_stained_glass"]
-sides = [40,40,40]
+sides = [8,8,8]
 
 f = open("cycle.txt", "r")
 maze = json.loads(f.read())
