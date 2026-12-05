@@ -21,6 +21,11 @@ def get_value(container, indices):
             return 0
     return container 
 
+def set_value(container, indices, value):
+    for i in indices[:-1]:
+        container = container[i]
+    container[indices[-1]] = value 
+
 lsides = [len(d)]
 side = [0]
 while True:
@@ -57,6 +62,25 @@ for pos in product(*(range(side) for side in lsides)):
 print(f"is good?: {good}")
 print(f"wrongs = {wrongs}")
 print(f"number of things = {total}")
+spos = side[:]
+while True:
+    set_value(d,spos,0)
+    dir = checkadj(d,spos,1)
+    if not dir:
+        break
+    else:
+        dir = dir[0]
+    spos[dir[0]]+=dir[1]
+cycle = False
+for pos in product(*(range(side) for side in lsides)):
+    if get_value(d,pos) == 1:
+        cycle = True
+        break
+if cycle:
+    print("MULTIPLE CYCLES!!!!")
+else:
+    print("just one cycle: good")
+
 
 end = perf_counter()
 
