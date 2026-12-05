@@ -11,7 +11,7 @@ import itertools
 
 start = perf_counter()
 
-sides = [100,100,100]
+sides = [10,10,10]
 
 staringcycle3 = [[
     [1,1,1,0],

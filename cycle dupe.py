@@ -4,7 +4,7 @@ from time import perf_counter
 
 start = perf_counter()
 
-sides = [4,4,4]
+sides = [10,10,10]
 
 staringcycle3 = [[
     [1,1,1,0],
