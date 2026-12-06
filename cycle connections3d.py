@@ -119,13 +119,13 @@ while True:
 
     #if no available dirs bactrack randomly
     if not avdir:
-        #ptc.pop(ptcindex)
-        ptc.remove(pos)
+        ptc.pop(ptcindex)
+        #ptc.remove(pos)
         if len(ptc) == 0:
             break
-        #ptcindex = randint(0,len(ptc)-1)
-        #pos = ptc[ptcindex][:]
-        pos = choice(ptc)
+        ptcindex = randint(0,len(ptc)-1)
+        pos = ptc[ptcindex][:]
+        #pos = choice(ptc)
         continue
 
     #random choice dir
@@ -178,9 +178,9 @@ while True:
 
 
     ptc.append(pos[:])
-    #ptcindex = randint(0,len(ptc)-1)
-    #pos = ptc[ptcindex][:]
-    pos = choice(ptc)
+    ptcindex = randint(0,len(ptc)-1)
+    pos = ptc[ptcindex][:]
+    #pos = choice(ptc)
 
 
 
